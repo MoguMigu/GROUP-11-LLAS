@@ -1,0 +1,8 @@
+{
+  "name": "Remix TindahanMatrix — Sari-Sari \u0026 Grocery Linear Algebra Planner",
+  "description": "Mobile-first offline linear algebra bundle solver (Ax \u003d b) and Cart POS dot-product planner (p · q) with 44 Philippine sari-sari and grocery items for Math 018.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
